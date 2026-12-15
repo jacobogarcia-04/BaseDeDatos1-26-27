@@ -37,8 +37,8 @@
     - [x] [Clase 23. SQL Avanzado: Transacciones](Parcial-2/4-SQL/10-sql-transacciones)
     - [x] [Clase 24. Optimización I: Índices y EXPLAIN](Parcial-2/4-SQL/11-optimizacion-1)
     - [x] [Clase 25. Optimización II: Buenas prácticas y rendimiento](Parcial-2/4-SQL/12-optimizacion-2)
-    - [ ] [Clase 26. MySQL Cloud: AWS RDS y Google Cloud SQL](Parcial-2/4-SQL/13-mysql-cloud)
-    - [ ] [Taller 2. Desarrollo de un caso práctico completo con SQL](Parcial-2/4-SQL/14-taller-sql)
+    - [x] [Clase 26. MySQL Cloud: AWS RDS y Google Cloud SQL](Parcial-2/4-SQL/13-mysql-cloud)
+    - [x] [Taller 2. Desarrollo de un caso práctico completo con SQL](Parcial-2/4-SQL/14-taller-sql)
 - [ ] Examen Final
 - [ ] Revisión del Examen Final
 
